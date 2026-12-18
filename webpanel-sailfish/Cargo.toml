@@ -4,24 +4,24 @@ version = "0.1.0"
 edition = "2021"
 
 [dependencies]
-futures = "0.3"
-serde = { version = "1.0", features = ["derive"] }
-serde_json = "1.0"
-axum = { version = "0.8.8", features = ["macros"] }
-tracing-subscriber = { version = "0.3.22", features = ["env-filter"] }
-tracing = "0.1.44"
-uuid = { version = "1.21.0", features = ["v4", "serde"] }
-toml = "1.0.3"
-chrono = { version = "0.4.44", features = ["serde"] }
-thiserror = "2.0.18"
-anyhow = "1.0.102"
-tokio = { version = "1.49.0", features = ["full"] }
+futures = "0.3.34"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+axum = { version = "0.8.9", features = ["macros"] }
+tracing-subscriber = { version = "0.3.24", features = ["env-filter"] }
+tracing = "0.1.45"
+uuid = { version = "1.29.3", features = ["v4", "serde"] }
+toml = "1.2.3"
+chrono = { version = "0.4.46", features = ["serde"] }
+thiserror = "2.0.21"
+anyhow = "1.0.105"
+tokio = { version = "1.54.2", features = ["full"] }
 bb8 = "0.9.1"
-diesel-async = { version = "0.7.4", features = ["bb8", "postgres"] }
-diesel = { version = "2.3.6", features = ["postgres", "chrono", "uuid"] }
-tower-http = { version = "0.6.8", features = ["cors", "fs"] }
+diesel-async = { version = "0.10.1", features = ["bb8", "postgres"] }
+diesel = { version = "2.4.1", features = ["postgres", "chrono", "uuid"] }
+tower-http = { version = "0.7.1", features = ["cors", "fs"] }
 tower = "0.5.3"
-sailfish = "0.8"
+sailfish = "0.11.9"
 
 [profile.release]
 lto = true
